@@ -1,0 +1,9 @@
+.env
+.env.local
+.venv/
+output/
+__pycache__/
+node_modules/
+.next/
+dist/
+npm-debug.log*
